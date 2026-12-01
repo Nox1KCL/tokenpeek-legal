@@ -218,11 +218,10 @@
                 <td>Tracks how many of the 3 complimentary Brand Styleguide PDF exports have been used on the Free tier.</td>
               </tr>
               <tr>
-                <td><code>cssCopyCount</code> &amp; <code>reviewPromptDismissed</code></td>
-                <td>Integer counter &amp; boolean flag</td>
+                <td><code>tokenpeekSchemaVersion</code></td>
+                <td>Integer schema version (<code>1</code>)</td>
                 <td>
-                  Shows a one-time, non-intrusive Chrome Web Store review banner after your 3rd successful "Copy CSS"
-                  action and permanently hides it once clicked or dismissed.
+                  Tracks local storage format migrations and ensures legacy unused keys are cleanly removed on upgrade.
                 </td>
               </tr>
               <tr>
@@ -322,7 +321,7 @@
         <ol>
           <li>
             <strong>Deactivate &amp; Release Your Pro License:</strong> Open TokenPeek on any webpage, click
-            <strong>PRO &check;</strong> in the floating control bar, and click
+            <strong>Page Tokens</strong> &rarr; <strong>PRO</strong> (or <strong>Manage license</strong>), and click
             <strong>Deactivate on this browser</strong>. TokenPeek releases the browser slot via Creem's API and
             immediately wipes your stored license key and instance ID from <code>chrome.storage.local</code>.
           </li>
@@ -330,7 +329,7 @@
             <strong>Delete All Local Extension Data:</strong> Open <code>chrome://extensions</code>, locate
             <strong>TokenPeek</strong>, and click <strong>Remove</strong>. Chrome immediately and permanently wipes the
             entire <code>chrome.storage.local</code> sandbox for TokenPeek (including <code>pdfExportCount</code>,
-            <code>cssCopyCount</code>, <code>reviewPromptDismissed</code>, and <code>tokenpeekLicense</code>).
+            <code>tokenpeekSchemaVersion</code>, and <code>tokenpeekLicense</code>).
           </li>
           <li>
             <strong>Purchase &amp; Billing Records:</strong> To access or delete billing records held by Creem, use your
