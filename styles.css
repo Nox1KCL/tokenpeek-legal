@@ -1,4 +1,4 @@
-/* TokenPeek Marketing & Legal — Shared Stylesheet (Brand Guide v2.0) */
+/* TokenPeek Marketing & Legal — Shared Stylesheet (Brand System v4.0: X3.3 Steel Blue x Mineral Sage + Zero Pills) */
 
 /* --- Self-hosted Fonts (Fontsource Latin + Mono Greek for Δ) --- */
 @font-face {
@@ -78,34 +78,40 @@
   --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-bg: #07100C;
-  --color-bg-alt: #0B1712;
-  --color-surface: #0F1F18;
-  --color-surface-hover: #14291F;
-  --color-border: #1D382B;
-  --color-border-strong: #2B5240;
+  --color-bg: #101419;
+  --color-bg-alt: #151B21;
+  --color-surface: #1B222A;
+  --color-surface-hover: #242D37;
+  --color-border: rgba(210, 228, 234, 0.1);
+  --color-border-strong: rgba(210, 228, 234, 0.18);
 
-  --color-text: #E6F0EA;
-  --color-text-muted: #A7BCB0;
-  --color-text-subtle: #7A9285;
-  --color-decor: #4A6256;
+  --color-text: #ECF1F3;
+  --color-text-muted: #96A7B2;
+  --color-text-subtle: #6A7B87;
+  --color-decor: #4A5A66;
 
-  --color-accent: #5EE6A8;
-  --color-accent-hover: #8DF0C4;
-  --color-accent-pressed: #2FCB8B;
-  --color-accent-border: #0E7A4F;
-  --color-accent-soft: #0B2A1E;
-  --color-on-accent: #07100C;
+  --color-accent: #6D9CD1;
+  --color-accent-hover: #83B0E0;
+  --color-accent-pressed: #507EB3;
+  --color-accent-border: rgba(109, 156, 209, 0.34);
+  --color-accent-soft: #1D3444;
+  --color-on-accent: #0E141B;
 
-  --color-pro: #F6C453;
-  --color-pro-soft: #2B2208;
-  --color-pro-border: #6B5318;
-  --color-danger: #FF7A6B;
+  --color-cta-bg: #EAF0F0;
+  --color-cta-hover: #F5F8F8;
+  --color-cta-pressed: #D5E0E0;
+  --color-cta-ink: #161C22;
 
+  --color-sage: #74B299;
+  --color-pro: #85BFA7;
+  --color-pro-soft: rgba(133, 191, 167, 0.14);
+  --color-pro-border: rgba(133, 191, 167, 0.32);
+  --color-danger: #E07B72;
+
+  --radius-tag: 4px;
   --radius-chip: 6px;
-  --radius-btn: 10px;
+  --radius-btn: 9px;
   --radius-card: 16px;
-  --radius-pill: 999px;
 
   --container: 1120px;
   --nav-h: 64px;
@@ -160,7 +166,7 @@ a:hover {
 }
 
 :focus-visible {
-  outline: 3px solid rgba(94, 230, 168, 0.4);
+  outline: 3px solid rgba(109, 156, 209, 0.45);
   outline-offset: 2px;
 }
 
@@ -382,19 +388,19 @@ kbd {
 }
 
 .btn-primary {
-  background-color: var(--color-accent);
-  color: var(--color-on-accent);
+  background-color: var(--color-cta-bg);
+  color: var(--color-cta-ink);
   border-color: transparent;
 }
 
 .btn-primary:hover {
-  background-color: var(--color-accent-hover);
-  color: var(--color-on-accent);
+  background-color: var(--color-cta-hover);
+  color: var(--color-cta-ink);
 }
 
 .btn-primary:active {
-  background-color: var(--color-accent-pressed);
-  color: var(--color-on-accent);
+  background-color: var(--color-cta-pressed);
+  color: var(--color-cta-ink);
 }
 
 .btn-secondary {
@@ -413,31 +419,34 @@ kbd {
   color: var(--color-text);
 }
 
-/* --- Badges --- */
+/* --- Inline Tier Indicators (ZERO colored pills) --- */
 .badge {
   display: inline-flex;
   align-items: center;
+  gap: 5px;
   font-family: var(--font-mono);
   font-size: 11px;
   line-height: 16px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  border: 1px solid transparent;
+  padding: 0;
+  border-radius: 0;
+  border: 0;
+  background: transparent;
 }
 
 .badge-free {
-  background-color: var(--color-accent-soft);
   color: var(--color-accent);
-  border-color: var(--color-accent-border);
 }
 
 .badge-pro {
-  background-color: var(--color-pro-soft);
   color: var(--color-pro);
-  border-color: var(--color-pro-border);
+}
+
+.badge-pro::before {
+  content: '✦';
+  font-size: 10px;
 }
 
 /* --- Typography Helpers --- */
@@ -558,7 +567,7 @@ kbd {
 .window-dots span {
   width: 10px;
   height: 10px;
-  border-radius: var(--radius-pill);
+  border-radius: 50%;
   background-color: var(--color-decor);
   display: block;
 }
@@ -860,7 +869,7 @@ kbd {
   top: 8px;
   width: 6px;
   height: 6px;
-  border-radius: var(--radius-pill);
+  border-radius: 50%;
   background-color: var(--color-border-strong);
 }
 

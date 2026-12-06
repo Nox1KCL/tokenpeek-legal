@@ -6,7 +6,7 @@
   <title>TokenPeek — Real design tokens from any live site</title>
   <meta name="description" content="Local-first Chrome extension for live CSS inspection, Tailwind v4 class mapping, CIELAB color clustering (ΔE &lt; 2.5), WCAG contrast, W3C tokens.json, Figma Variables JSON, AI prompts, and PDF styleguides.">
   <link rel="canonical" href="https://tokenpeek.noxielabs.space/">
-  <meta name="theme-color" content="#07100C">
+  <meta name="theme-color" content="#101419">
 
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://tokenpeek.noxielabs.space/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="TokenPeek lockup, headline, and dark forest hover inspector preview">
+  <meta property="og:image:alt" content="TokenPeek X-Ray Loupe lockup, headline, and Steel Blue x Mineral Sage CSS inspector preview">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="TokenPeek — Real design tokens from any live site">
   <meta name="twitter:description" content="Hover an element, get its Tailwind v4 class. Export the whole palette to @theme, W3C JSON or Figma Variables.">
@@ -36,7 +36,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="./index.html">
-        <svg viewBox="0 0 128 128" width="28" height="28" aria-hidden="true"><rect width="128" height="128" rx="30" fill="#0B1712"/><rect x="1.5" y="1.5" width="125" height="125" rx="28.5" fill="none" stroke="#2B5240" stroke-width="3"/><rect x="62" y="58" width="44" height="44" rx="10" fill="#F6C453"/><path d="M36 26 L36 91.6 L54.45 73.15 L66.75 101.85 L77 97.75 L64.7 69.05 L89.3 69.05 Z" fill="#5EE6A8" stroke="#0B1712" stroke-width="5.5" stroke-linejoin="round" paint-order="stroke"/></svg>
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><defs><mask id="tp-x3-hd-o" maskUnits="userSpaceOnUse"><rect width="64" height="64" fill="#fff"/><circle cx="34" cy="34" r="19.8" fill="#000"/></mask><clipPath id="tp-x3-hd-l"><circle cx="34" cy="34" r="14.2"/></clipPath></defs><rect x="7" y="7" width="34" height="34" rx="9.5" fill="#689F88" mask="url(#tp-x3-hd-o)"/><g clip-path="url(#tp-x3-hd-l)"><circle cx="34" cy="34" r="15" fill="#1D3444"/><rect x="7" y="7" width="32" height="32" rx="8.5" stroke="#98CDB6" stroke-width="3.4"/><rect x="33" y="33" width="8.5" height="8.5" rx="2.2" fill="#98CDB6"/></g><path d="M 46.5 46.5 L 56 56" stroke="#507EB3" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="34" r="17" stroke="#507EB3" stroke-width="5.8"/></svg>
         <span>Token<span class="brand-peek">Peek</span></span>
       </a>
 
@@ -110,9 +110,9 @@
             <div class="window-tabs" role="tablist" aria-label="Product views">
               <button class="window-tab" type="button" role="tab" id="tab-tailwind" aria-selected="true" aria-controls="panel-tailwind">Tailwind v4</button>
               <button class="window-tab" type="button" role="tab" id="tab-hover" aria-selected="false" aria-controls="panel-hover" tabindex="-1">Hover</button>
-              <button class="window-tab" type="button" role="tab" id="tab-colors" aria-selected="false" aria-controls="panel-colors" tabindex="-1">Colors</button>
-              <button class="window-tab" type="button" role="tab" id="tab-wcag" aria-selected="false" aria-controls="panel-wcag" tabindex="-1">WCAG</button>
-              <button class="window-tab" type="button" role="tab" id="tab-exports" aria-selected="false" aria-controls="panel-exports" tabindex="-1">Exports &amp; AI</button>
+              <button class="window-tab" type="button" role="tab" id="tab-colors" aria-selected="false" aria-controls="panel-colors" tabindex="-1">Design AI</button>
+              <button class="window-tab" type="button" role="tab" id="tab-wcag" aria-selected="false" aria-controls="panel-wcag" tabindex="-1">Tokens &amp; WCAG</button>
+              <button class="window-tab" type="button" role="tab" id="tab-exports" aria-selected="false" aria-controls="panel-exports" tabindex="-1">PDF &amp; Exports</button>
               <button class="window-tab" type="button" role="tab" id="tab-video" aria-selected="false" aria-controls="panel-video" tabindex="-1">
                 <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><polygon points="2.5,1.5 10.5,6 2.5,10.5"/></svg>
                 Video
@@ -122,19 +122,19 @@
 
           <div class="window-media">
             <div class="window-panel" id="panel-tailwind" role="tabpanel" aria-labelledby="tab-tailwind">
-              <img src="./assets/screens/02-tailwind.webp" width="1174" height="615" alt="TokenPeek pinned inspector converting an element to Tailwind v4 utility classes including hover states" decoding="async" fetchpriority="high">
+              <img src="./assets/screens/02-tailwind.webp" width="1174" height="615" alt="TokenPeek Neutral Carbon inspector copying a live pricing card into Tailwind v4 JSX subtree with 3 free copies" decoding="async" fetchpriority="high">
             </div>
             <div class="window-panel" id="panel-hover" role="tabpanel" aria-labelledby="tab-hover" hidden>
-              <img src="./assets/screens/01-hover.webp" width="1174" height="615" alt="TokenPeek live 60 fps hover inspector showing dimensions, font, color swatches, and keyboard controls" loading="lazy" decoding="async">
+              <img src="./assets/screens/01-hover.webp" width="1174" height="615" alt="TokenPeek live 60 fps hover inspector showing box-model, font, instant #HEX swatches, and keyboard controls" loading="lazy" decoding="async">
             </div>
             <div class="window-panel" id="panel-colors" role="tabpanel" aria-labelledby="tab-colors" hidden>
-              <img src="./assets/screens/03-colors.webp" width="1174" height="615" alt="TokenPeek Page Tokens drawer clustering 33 raw shades into 16 clean OKLCH color tokens" loading="lazy" decoding="async">
+              <img src="./assets/screens/03-colors.webp" width="1174" height="615" alt="TokenPeek Design DNA tab extracting surface, palette, typography, and Copy for AI prompts for Cursor and Claude" loading="lazy" decoding="async">
             </div>
             <div class="window-panel" id="panel-wcag" role="tabpanel" aria-labelledby="tab-wcag" hidden>
-              <img src="./assets/screens/04-wcag.webp" width="1174" height="615" alt="TokenPeek Page Tokens drawer showing WCAG AA, AAA, and Fail contrast ratios on extracted colors" loading="lazy" decoding="async">
+              <img src="./assets/screens/04-wcag.webp" width="1174" height="615" alt="TokenPeek Page Tokens drawer clustering 31 raw shades into 12 OKLCH tokens with WCAG AA and AAA contrast badges" loading="lazy" decoding="async">
             </div>
             <div class="window-panel" id="panel-exports" role="tabpanel" aria-labelledby="tab-exports" hidden>
-              <img src="./assets/screens/05-exports.webp" width="1174" height="615" alt="TokenPeek Subtree JSX, Copy for AI prompt, W3C tokens.json, Tailwind @theme, Figma JSON, and white-label PDF export" loading="lazy" decoding="async">
+              <img src="./assets/screens/05-exports.webp" width="1174" height="615" alt="TokenPeek W3C tokens.json, Tailwind @theme, Figma Variables JSON, and vector A4 Brand Styleguide PDF export" loading="lazy" decoding="async">
             </div>
             <div class="window-panel" id="panel-video" role="tabpanel" aria-labelledby="tab-video" hidden>
               <video id="demo-video" controls playsinline preload="none" width="1280" height="720" poster="./assets/demo-poster.png">
@@ -308,11 +308,11 @@
             <p class="tier-price">$0</p>
             <p class="tier-cadence">forever</p>
             <ul class="tier-list">
-              <li>Unlimited live CSS &amp; box-model inspection</li>
+              <li>Unlimited live CSS, #HEX &amp; box-model inspection</li>
               <li>Keyboard navigation &amp; open Shadow DOM</li>
-              <li>1-click Clean CSS &amp; Tailwind v4 (Element)</li>
+              <li>Unlimited Clean CSS &amp; Tailwind v4 (Element)</li>
               <li>Full Page Tokens drawer &amp; 1-click token copy</li>
-              <li>3 Brand Styleguide PDF exports</li>
+              <li><strong>3 free copies each:</strong> Subtree JSX, ✦ Copy for AI &amp; Brand PDF</li>
             </ul>
             <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk" target="_blank" rel="noopener noreferrer">
               Install free
@@ -383,7 +383,7 @@
           <details class="faq-item">
             <summary>How do I activate TokenPeek Pro?</summary>
             <p class="faq-answer">
-              No TokenPeek account is required. After checkout on Creem, copy your license key from the receipt page or confirmation email. Open any webpage in Chrome, click the <strong>TokenPeek</strong> toolbar icon, click <strong>Page Tokens</strong> &rarr; <strong>Get Pro &rarr;</strong> (or any <strong>PRO</strong> badge), paste your key, and press <strong>Activate</strong>.
+              No TokenPeek account is required. After checkout on Creem, copy your license key from the receipt page or confirmation email. Open any webpage in Chrome, click the <strong>TokenPeek</strong> toolbar icon, click <strong>Pro</strong> in the floating control bar (or any <strong>PRO</strong> badge), paste your key, and press <strong>Activate</strong>.
             </p>
           </details>
 
@@ -418,7 +418,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <a class="brand" href="./index.html">
-          <svg viewBox="0 0 128 128" width="24" height="24" aria-hidden="true"><rect width="128" height="128" rx="30" fill="#0B1712"/><rect x="1.5" y="1.5" width="125" height="125" rx="28.5" fill="none" stroke="#2B5240" stroke-width="3"/><rect x="62" y="58" width="44" height="44" rx="10" fill="#F6C453"/><path d="M36 26 L36 91.6 L54.45 73.15 L66.75 101.85 L77 97.75 L64.7 69.05 L89.3 69.05 Z" fill="#5EE6A8" stroke="#0B1712" stroke-width="5.5" stroke-linejoin="round" paint-order="stroke"/></svg>
+          <svg viewBox="0 0 64 64" width="24" height="24" aria-hidden="true"><defs><mask id="tp-x3-ft-o" maskUnits="userSpaceOnUse"><rect width="64" height="64" fill="#fff"/><circle cx="34" cy="34" r="19.8" fill="#000"/></mask><clipPath id="tp-x3-ft-l"><circle cx="34" cy="34" r="14.2"/></clipPath></defs><rect x="7" y="7" width="34" height="34" rx="9.5" fill="#689F88" mask="url(#tp-x3-ft-o)"/><g clip-path="url(#tp-x3-ft-l)"><circle cx="34" cy="34" r="15" fill="#1D3444"/><rect x="7" y="7" width="32" height="32" rx="8.5" stroke="#98CDB6" stroke-width="3.4"/><rect x="33" y="33" width="8.5" height="8.5" rx="2.2" fill="#98CDB6"/></g><path d="M 46.5 46.5 L 56 56" stroke="#507EB3" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="34" r="17" stroke="#507EB3" stroke-width="5.8"/></svg>
           <span>Token<span class="brand-peek">Peek</span></span>
         </a>
         <span class="footer-meta">Updated November 2026</span>
