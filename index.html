@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TokenPeek — Real design tokens from any live site</title>
-  <meta name="description" content="Local-first Chrome extension for live CSS inspection, Tailwind v4 class mapping, CIELAB color clustering (ΔE &lt; 2.5), WCAG contrast, W3C tokens.json, Figma Variables JSON, AI prompts, and PDF styleguides.">
+  <title>TokenPeek CSS — Local-first CSS Inspector, Tailwind v4 &amp; Design Tokens (Zero &lt;all_urls&gt;)</title>
+  <meta name="description" content="100% local-first Chrome extension with zero <all_urls>: live CSS inspection, Tailwind v4 mapping, Copy for AI Design DNA prompts for Cursor/Claude, unlimited SVG extraction, OKLCH clustering, W3C/Figma tokens, and Brand Styleguide PDFs.">
   <link rel="canonical" href="https://tokenpeek.noxielabs.space/">
   <meta name="theme-color" content="#101419">
 
@@ -14,15 +14,15 @@
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tokenpeek.noxielabs.space/">
-  <meta property="og:title" content="TokenPeek — Real design tokens from any live site">
-  <meta property="og:description" content="Hover an element, get its Tailwind v4 class. Export the whole palette to @theme, W3C JSON or Figma Variables.">
+  <meta property="og:title" content="TokenPeek CSS — Local-first CSS Inspector, Tailwind v4 &amp; Design Tokens">
+  <meta property="og:description" content="Zero <all_urls>, zero accounts. Hover any element for clean CSS &amp; Tailwind v4, Copy for AI Design DNA, unlimited SVGs, and Brand Styleguide PDFs.">
   <meta property="og:image" content="https://tokenpeek.noxielabs.space/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="TokenPeek X-Ray Loupe lockup, headline, and Steel Blue x Mineral Sage CSS inspector preview">
+  <meta property="og:image:alt" content="TokenPeek CSS X-Ray Loupe lockup, headline, and Steel Blue x Mineral Sage CSS inspector preview">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="TokenPeek — Real design tokens from any live site">
-  <meta name="twitter:description" content="Hover an element, get its Tailwind v4 class. Export the whole palette to @theme, W3C JSON or Figma Variables.">
+  <meta name="twitter:title" content="TokenPeek CSS — Local-first CSS Inspector, Tailwind v4 &amp; Design Tokens">
+  <meta name="twitter:description" content="Zero <all_urls>, zero accounts. Hover any element for clean CSS &amp; Tailwind v4, Copy for AI Design DNA, unlimited SVGs, and Brand Styleguide PDFs.">
   <meta name="twitter:image" content="https://tokenpeek.noxielabs.space/assets/og.png">
 
   <link rel="preload" href="./assets/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -42,7 +42,9 @@
 
       <nav class="site-nav" aria-label="Primary">
         <a href="#features">Features</a>
+        <a href="#permissions">Permissions</a>
         <a href="#pricing">Pricing</a>
+        <a href="./compare/">Compare</a>
         <a href="#faq">FAQ</a>
       </nav>
 
@@ -66,7 +68,9 @@
         </summary>
         <nav class="nav-drawer" aria-label="Mobile">
           <a href="#features">Features</a>
+          <a href="#permissions">Permissions</a>
           <a href="#pricing">Pricing</a>
+          <a href="./compare/">Compare</a>
           <a href="#faq">FAQ</a>
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk" target="_blank" rel="noopener noreferrer">
             Add to Chrome, free
@@ -79,22 +83,38 @@
   <main id="main">
     <section class="section-hero">
       <div class="container hero-inner">
-        <p class="eyebrow">Chrome Extension &middot; Local-First</p>
+        <p class="eyebrow">Chrome Extension &middot; Local-First &middot; Zero &lt;all_urls&gt;</p>
         <h1 class="hero-title">Real design tokens from any live site.</h1>
         <p class="hero-subhead">
-          Hover an element, get its Tailwind v4 class. Export the whole palette to @theme, W3C JSON or Figma Variables.
+          Hover any element for Clean CSS &amp; Tailwind v4. Copy exact Design DNA for Cursor &amp; Claude Code, extract unlimited SVGs, or export Brand Styleguide PDFs.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk" target="_blank" rel="noopener noreferrer">
             Add to Chrome, free
           </a>
-          <a class="btn btn-secondary" href="#pricing">
-            See pricing
+          <a class="btn btn-secondary" href="#permissions">
+            Inspect manifest.json
           </a>
         </div>
         <p class="hero-trust">
-          No account &middot; runs on click &middot; no outbound requests on the free tier
+          No account &middot; zero <code>&lt;all_urls&gt;</code> &middot; runs only on click &middot; $29 one-time Pro
         </p>
+
+        <div class="mobile-bridge" aria-label="Save link for desktop Chrome">
+          <p class="mobile-bridge-head">On a phone or tablet?</p>
+          <p class="mobile-bridge-copy">
+            TokenPeek CSS installs on desktop Chrome. Save the direct Chrome Web Store link for your computer:
+          </p>
+          <div class="mobile-bridge-actions">
+            <button class="btn btn-secondary" type="button" id="copy-desktop-link">
+              Copy desktop link
+            </button>
+            <a class="btn btn-secondary" href="mailto:?subject=Install%20TokenPeek%20CSS%20on%20desktop%20Chrome&amp;body=TokenPeek%20CSS%20(local-first%20CSS%20%26%20Design%20Token%20inspector%2C%20zero%20%3Call_urls%3E)%3A%0Ahttps%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fihdffeghhnfipknimjiegjalpmfkbclk%3Futm_source%3Dsite%26utm_medium%3Dmobile_bridge%26utm_campaign%3Demail_self">
+              Email link to myself
+            </a>
+          </div>
+          <p class="mobile-bridge-status" id="copy-desktop-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
@@ -213,8 +233,8 @@
                 <line x1="9" y1="17" x2="13" y2="17"></line>
               </svg>
             </div>
-            <h3>Token export</h3>
-            <p>@theme, W3C tokens.json, Figma Variables JSON, and PDF styleguides.</p>
+            <h3>Tokens, SVGs &amp; Brand PDF</h3>
+            <p>Unlimited SVG extraction (PNG, JSX, batch .zip), @theme, W3C/Figma JSON, and vector A4 Brand Styleguide PDFs.</p>
           </article>
 
           <article class="feature-card">
@@ -292,7 +312,74 @@
       </div>
     </section>
 
-    <section id="pricing" class="section">
+    <section id="permissions" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Permissions &amp; Architecture</p>
+          <h2 class="section-title">Zero &lt;all_urls&gt;. Nothing runs until you click.</h2>
+        </div>
+
+        <div class="permissions-grid">
+          <div class="manifest-card">
+            <div class="manifest-bar">
+              <span class="manifest-filename">manifest.json (MV3)</span>
+              <span class="manifest-tag">Verified minimal permissions</span>
+            </div>
+            <pre class="manifest-code"><code>{
+  <span class="mk">"manifest_version"</span>: 3,
+  <span class="mk">"permissions"</span>: [
+    <span class="ms">"activeTab"</span>,
+    <span class="ms">"scripting"</span>,
+    <span class="ms">"storage"</span>
+  ],
+  <span class="mc">// Narrowed strictly to optional Pro license checks</span>
+  <span class="mk">"host_permissions"</span>: [
+    <span class="ms">"https://tokenpeek-license-proxy.noxie-tokenpeek.workers.dev/*"</span>
+  ]
+  <span class="mc">// NEVER: &lt;all_urls&gt;, webRequest, tabs, history, cookies</span>
+}</code></pre>
+          </div>
+
+          <div class="perm-stack">
+            <div class="perm-item">
+              <div class="perm-item-head">
+                <span class="perm-key">activeTab + scripting</span>
+                <span class="perm-scope">Click-only injection</span>
+              </div>
+              <p>
+                No background content script runs on your tabs. TokenPeek injects its isolated Shadow DOM HUD only when you click the toolbar icon, and unmounts completely on <code>Esc</code>.
+              </p>
+            </div>
+
+            <div class="perm-item">
+              <div class="perm-item-head">
+                <span class="perm-key">storage (TRUSTED_CONTEXTS)</span>
+                <span class="perm-scope">Local only</span>
+              </div>
+              <p>
+                Stores local free-trial counters and optional license status inside the background worker. Webpage scripts cannot read it, and zero browsing or page data ever leaves your device.
+              </p>
+            </div>
+
+            <div class="perm-item">
+              <div class="perm-item-head">
+                <span class="perm-key">0 accounts &middot; 0 telemetry</span>
+                <span class="perm-scope">100% client-side</span>
+              </div>
+              <p>
+                All CSS diffing, OKLCH clustering, SVG sanitization, and vector PDF rendering run locally in-browser. The only network call is an optional Pro license activation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <p class="crypto-note">
+          <strong>Name clarity:</strong> <strong>TokenPeek CSS</strong> is an independent local-first CSS &amp; Design Token inspector built by Noxie Labs. It is <strong>not affiliated</strong> with any unrelated cryptocurrency extension sharing a similar name, and never requests browsing history, location, or broad website permissions.
+        </p>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Pricing</p>
@@ -312,6 +399,7 @@
               <li>Keyboard navigation &amp; open Shadow DOM</li>
               <li>Unlimited Clean CSS &amp; Tailwind v4 (Element)</li>
               <li>Full Page Tokens drawer &amp; 1-click token copy</li>
+              <li>Unlimited <strong>SVG extraction</strong> (PNG, JSX &amp; batch <code>.zip</code>)</li>
               <li><strong>3 free copies each:</strong> Subtree JSX, ✦ Copy for AI &amp; Brand PDF</li>
             </ul>
             <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk" target="_blank" rel="noopener noreferrer">
@@ -365,7 +453,7 @@
       </div>
     </section>
 
-    <section id="faq" class="section section-alt">
+    <section id="faq" class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">FAQ</p>
@@ -395,6 +483,13 @@
           </details>
 
           <details class="faq-item">
+            <summary>Why is there another extension named &ldquo;TokenPeek&rdquo; on the Chrome Web Store?</summary>
+            <p class="faq-answer">
+              An unrelated cryptocurrency extension also uses the name &ldquo;TokenPeek&rdquo;. <strong>TokenPeek CSS</strong> is a completely separate developer tool by Noxie Labs (<code>ihdffeghhnfipknimjiegjalpmfkbclk</code>) with zero telemetry, zero browsing-history access, and zero <code>&lt;all_urls&gt;</code> permissions. Use the direct Chrome Web Store links on this site or search <strong>TokenPeek CSS</strong>.
+            </p>
+          </details>
+
+          <details class="faq-item">
             <summary>What is your refund policy?</summary>
             <p class="faq-answer">
               Every Lifetime Solo ($29) and Lifetime Team ($79) purchase includes a straightforward <strong>14-day money-back guarantee</strong>. If TokenPeek Pro isn&rsquo;t right for your workflow, contact <a href="mailto:noxielabs@gmail.com">noxielabs@gmail.com</a> with your Creem order ID within 14 days for a full refund (refunded keys are automatically disabled).
@@ -404,7 +499,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-alt">
       <div class="container cta-row">
         <h2 class="section-title">Inspect any site in one click.</h2>
         <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk" target="_blank" rel="noopener noreferrer">
@@ -421,9 +516,13 @@
           <svg viewBox="0 0 64 64" width="24" height="24" fill="none" aria-hidden="true"><defs><mask id="tp-x3-ft-o" maskUnits="userSpaceOnUse"><rect width="64" height="64" fill="#fff"/><circle cx="34" cy="34" r="19.8" fill="#000"/></mask><clipPath id="tp-x3-ft-l"><circle cx="34" cy="34" r="14.2"/></clipPath></defs><rect x="7" y="7" width="34" height="34" rx="9.5" fill="#689F88" mask="url(#tp-x3-ft-o)"/><g clip-path="url(#tp-x3-ft-l)"><circle cx="34" cy="34" r="15" fill="#1D3444"/><rect x="7" y="7" width="32" height="32" rx="8.5" fill="none" stroke="#98CDB6" stroke-width="3.4"/><rect x="33" y="33" width="8.5" height="8.5" rx="2.2" fill="#98CDB6"/></g><path d="M 46.5 46.5 L 56 56" fill="none" stroke="#507EB3" stroke-width="8" stroke-linecap="round"/><circle cx="34" cy="34" r="17" fill="none" stroke="#507EB3" stroke-width="5.8"/></svg>
           <span>Token<span class="brand-peek">Peek</span></span>
         </a>
-        <span class="footer-meta">Updated November 2026</span>
+        <span class="footer-meta">Updated December 2026</span>
       </div>
       <nav class="footer-links" aria-label="Footer">
+        <a href="./compare/">Compare</a>
+        <a href="./compare/visbug-alternative/">VisBug Alternative</a>
+        <a href="./compare/tokenpeek-vs-miromiro/">vs MiroMiro</a>
+        <a href="./compare/tokenpeek-vs-css-peeper/">vs CSS Peeper</a>
         <a href="./privacy.html">Privacy</a>
         <a href="./terms.html">Terms</a>
         <a href="mailto:noxielabs@gmail.com">Contact</a>
@@ -440,6 +539,23 @@
         });
         document.addEventListener("keydown", function (e) {
           if (e.key === "Escape" && m.hasAttribute("open")) m.removeAttribute("open");
+        });
+      }
+
+      var copyBtn = document.getElementById("copy-desktop-link");
+      var copyStatus = document.getElementById("copy-desktop-status");
+      if (copyBtn) {
+        var desktopUrl = "https://chromewebstore.google.com/detail/ihdffeghhnfipknimjiegjalpmfkbclk?utm_source=site&utm_medium=mobile_bridge&utm_campaign=copy_link";
+        copyBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(desktopUrl).then(function () {
+              if (copyStatus) copyStatus.textContent = "Copied Chrome Web Store link — open it on desktop Chrome.";
+            }).catch(function () {
+              if (copyStatus) copyStatus.textContent = desktopUrl;
+            });
+          } else if (copyStatus) {
+            copyStatus.textContent = desktopUrl;
+          }
         });
       }
 
