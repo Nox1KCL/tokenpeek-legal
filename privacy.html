@@ -135,7 +135,7 @@
         </p>
         <ul>
           <li>Webpage DOM content, text, images, stylesheets, extracted design tokens, or generated PDFs</li>
-          <li>Website URLs, hostnames, tab titles, or browsing history</li>
+          <li>Website URLs, hostnames, tab titles, or browsing history (any sites you voluntarily save in your local Saved Library remain strictly inside on-device browser storage)</li>
           <li>Personal identifying information (name, email address, account credentials, or hardware fingerprints)</li>
           <li>Browser cookies, session tokens, form inputs, or clipboard contents</li>
           <li>Usage analytics, telemetry events, crash dumps, or third-party advertising trackers</li>
@@ -179,9 +179,7 @@
                 <td><code>storage</code></td>
                 <td>Local browser profile only</td>
                 <td>
-                  Persists lightweight local state inside <code>chrome.storage.local</code> (free Brand PDF export count,
-                  one-time review banner dismissal state, and cached Pro license validation state). No data is synced to
-                  external servers.
+                  Persists lightweight local state inside <code>chrome.storage.local</code> (free-tier usage counters, review prompt dismissal state, customizable hotkeys, local Saved Library / Recent site snapshots, and cached Pro license validation state). No data is synced to external servers.
                 </td>
               </tr>
               <tr>
@@ -213,13 +211,23 @@
             </thead>
             <tbody>
               <tr>
-                <td><code>pdfExportCount</code></td>
-                <td>Non-negative integer (e.g., <code>0</code>–<code>3</code>)</td>
-                <td>Tracks how many of the 3 complimentary Brand Styleguide PDF exports have been used on the Free tier.</td>
+                <td><code>pdfExportCount</code>, <code>subtreeCopyCount</code>, <code>aiCopyCount</code></td>
+                <td>Non-negative integers (<code>0</code>–<code>3</code>)</td>
+                <td>Track complimentary free-tier exports for Brand Styleguide PDFs, Tailwind Subtrees, and Copy for AI prompts.</td>
+              </tr>
+              <tr>
+                <td><code>tokenpeekHotkeys</code></td>
+                <td>Local keyboard shortcut map</td>
+                <td>Preserves custom rebindable HUD shortcuts configured in the drawer.</td>
+              </tr>
+              <tr>
+                <td><code>tokenpeekSavedLibrary</code></td>
+                <td>User-bookmarked site palettes &amp; up to 12 recent site scans</td>
+                <td>Lets you revisit saved brand palettes and fonts offline; stays strictly on your device in <code>TRUSTED_CONTEXTS</code> storage.</td>
               </tr>
               <tr>
                 <td><code>tokenpeekSchemaVersion</code></td>
-                <td>Integer schema version (<code>1</code>)</td>
+                <td>Integer schema version (<code>3</code>)</td>
                 <td>
                   Tracks local storage format migrations and ensures legacy unused keys are cleanly removed on upgrade.
                 </td>
