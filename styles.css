@@ -208,6 +208,100 @@ kbd {
   padding: 0 24px;
 }
 
+/* --- New Year Promo Strip (Brand v4.0 · X3.3, zero pills) --- */
+.promo-bar {
+  background-color: var(--color-bg-alt);
+  border-bottom: 1px solid var(--color-pro-border);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--color-text-muted);
+}
+
+.promo-bar-inner {
+  min-height: 40px;
+  padding: 8px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  text-align: center;
+}
+
+.promo-bar-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-pro);
+}
+
+.promo-bar-text strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.promo-code-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-pro-border);
+  border-radius: var(--radius-tag);
+  padding: 2px 9px;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.promo-code-btn:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-pro);
+}
+
+.promo-code-btn.is-copied {
+  color: var(--color-sage);
+  border-color: var(--color-sage);
+}
+
+.promo-bar-link {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.promo-bar-link:hover {
+  color: var(--color-accent-hover);
+  text-decoration: underline;
+}
+
+.pricing-promo-note {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-pro-border);
+  border-radius: var(--radius-btn);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-text-muted);
+}
+
+.pricing-promo-note strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
 /* --- Shared Sticky Navigation --- */
 .site-header {
   position: sticky;
@@ -1817,6 +1911,7 @@ kbd {
 }
 
 @media print {
+  .promo-bar,
   .site-header,
   .nav-mobile {
     display: none;

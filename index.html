@@ -33,6 +33,17 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="promo-bar" role="region" aria-label="New Year offer">
+    <div class="container promo-bar-inner">
+      <span class="promo-bar-tag">✦ New Year · Until Jan 3</span>
+      <span class="promo-bar-text"><strong>30% off Lifetime Pro</strong> ($20.30 Solo &middot; $55.30 Team) at checkout with</span>
+      <button class="promo-code-btn" type="button" data-copy-code="NEWYEAR30" aria-label="Copy promo code NEWYEAR30">
+        NEWYEAR30
+      </button>
+      <a class="promo-bar-link" href="#pricing">See pricing &rarr;</a>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="./index.html">
@@ -386,6 +397,13 @@
           <h2 class="section-title">Pay once. Own it forever.</h2>
         </div>
 
+        <div class="pricing-promo-note">
+          <span><strong style="color: var(--color-pro);">✦ New Year offer (until Jan 3):</strong> 30% off both Lifetime plans — <strong>$20.30 Solo</strong> or <strong>$55.30 Team</strong> (5 seats) at Creem checkout.</span>
+          <button class="promo-code-btn" type="button" data-copy-code="NEWYEAR30" aria-label="Copy promo code NEWYEAR30">
+            Copy code: NEWYEAR30
+          </button>
+        </div>
+
         <div class="pricing-grid">
           <article class="price-card">
             <div class="price-head">
@@ -558,6 +576,27 @@
           }
         });
       }
+
+      var copyCodeBtns = document.querySelectorAll("[data-copy-code]");
+      copyCodeBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var code = btn.getAttribute("data-copy-code") || "NEWYEAR30";
+          var orig = btn.textContent;
+          var done = function () {
+            btn.classList.add("is-copied");
+            btn.textContent = "Copied " + code;
+            setTimeout(function () {
+              btn.classList.remove("is-copied");
+              btn.textContent = orig;
+            }, 1800);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(done).catch(done);
+          } else {
+            done();
+          }
+        });
+      });
 
       var tablist = document.querySelector(".window-tabs");
       if (!tablist) return;

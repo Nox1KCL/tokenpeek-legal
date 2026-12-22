@@ -20,6 +20,17 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="promo-bar" role="region" aria-label="New Year offer">
+    <div class="container promo-bar-inner">
+      <span class="promo-bar-tag">✦ New Year · Until Jan 3</span>
+      <span class="promo-bar-text"><strong>30% off Lifetime Pro</strong> ($20.30 Solo &middot; $55.30 Team) at checkout with</span>
+      <button class="promo-code-btn" type="button" data-copy-code="NEWYEAR30" aria-label="Copy promo code NEWYEAR30">
+        NEWYEAR30
+      </button>
+      <a class="promo-bar-link" href="../../index.html#pricing">See pricing &rarr;</a>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="../../index.html">
@@ -63,7 +74,7 @@
             Inspect manifest.json
           </a>
         </div>
-        <p class="compare-meta">Pricing verified December 2026 from public product pages · Zero &lt;all_urls&gt; · No login wall</p>
+        <p class="compare-meta">Pricing verified December 2026 from public product pages · Zero &lt;all_urls&gt; · No login wall · New Year code <code>NEWYEAR30</code> takes 30% off until Jan 3 ($20.30 Solo / $55.30 Team)</p>
       </div>
     </section>
 
@@ -203,5 +214,28 @@
       </nav>
     </div>
   </footer>
+  <script>
+    (function () {
+      document.querySelectorAll("[data-copy-code]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var code = btn.getAttribute("data-copy-code") || "NEWYEAR30";
+          var orig = btn.textContent;
+          var done = function () {
+            btn.classList.add("is-copied");
+            btn.textContent = "Copied " + code;
+            setTimeout(function () {
+              btn.classList.remove("is-copied");
+              btn.textContent = orig;
+            }, 1800);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(done).catch(done);
+          } else {
+            done();
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
